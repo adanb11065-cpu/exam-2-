@@ -1,0 +1,1058 @@
+{
+  "title": "Exam #2 Nutrition & Metabolism Review",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "What enzyme breaks down lactose?",
+      "options": ["Lactase", "Sucrase", "Amylase", "Maltase"],
+      "correct_answer": "Lactase",
+      "explanation": "Lactase is the enzyme responsible for breaking down lactose into glucose and galactose in the small intestine.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Which disaccharide is made of glucose and fructose?",
+      "options": ["Sucrose", "Lactose", "Maltose", "Galactose"],
+      "correct_answer": "Sucrose",
+      "explanation": "Sucrose is composed of glucose and fructose, commonly known as table sugar.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is the stored form of glucose in humans?",
+      "options": ["Glycogen", "Fiber", "Fructose", "Cellulose"],
+      "correct_answer": "Glycogen",
+      "explanation": "Glycogen is the stored form of glucose found in the liver and muscles, used for energy during fasting or exercise.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "Which hormone lowers blood glucose after eating?",
+      "options": ["Insulin", "Glucagon", "Cortisol", "Adrenaline"],
+      "correct_answer": "Insulin",
+      "explanation": "Insulin, produced by the pancreas, allows glucose to enter cells and lowers blood sugar levels after meals.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Which hormone raises blood glucose during fasting?",
+      "options": ["Glucagon", "Insulin", "Estrogen", "Cortisol"],
+      "correct_answer": "Glucagon",
+      "explanation": "Glucagon increases blood glucose by stimulating glycogen breakdown and glucose release by the liver.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What enzyme breaks down carbohydrates?",
+      "options": ["Amylase", "Lactase", "Sucrase", "Pepsin"],
+      "correct_answer": "Amylase",
+      "explanation": "Amylase breaks complex carbohydrates like starch into simpler sugars for digestion.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which macronutrient cannot be stored by the body?",
+      "options": ["Protein", "Fat", "Carbohydrate", "Glucose"],
+      "correct_answer": "Protein",
+      "explanation": "Protein cannot be stored by the body; excess amino acids are broken down for energy or converted to fat.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is fiber classified as?",
+      "options": ["Indigestible polysaccharide", "Simple carbohydrate", "Protein", "Lipid"],
+      "correct_answer": "Indigestible polysaccharide",
+      "explanation": "Fiber is an indigestible carbohydrate that aids digestion, supports gut health, and lowers cholesterol absorption.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What is the glycemic index?",
+      "options": [
+        "A measure of how fast carbohydrates raise blood sugar",
+        "A measure of food taste",
+        "A measure of calories per gram",
+        "A measure of enzyme activity"
+      ],
+      "correct_answer": "A measure of how fast carbohydrates raise blood sugar",
+      "explanation": "The glycemic index ranks carbohydrates based on their effect on blood glucose levels.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "How can you lower a meal's glycemic index?",
+      "options": ["Add protein or fiber", "Add sugar", "Add salt", "Add caffeine"],
+      "correct_answer": "Add protein or fiber",
+      "explanation": "Adding protein or fiber slows carbohydrate digestion, resulting in a lower blood sugar response.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What artificial sweetener is made from two amino acids?",
+      "options": ["Aspartame", "Sucralose", "Stevia", "Saccharin"],
+      "correct_answer": "Aspartame",
+      "explanation": "Aspartame is composed of phenylalanine and aspartic acid and provides calories.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Why can people with PKU not consume aspartame?",
+      "options": [
+        "They can't metabolize phenylalanine",
+        "It raises blood sugar",
+        "It causes dehydration",
+        "It contains gluten"
+      ],
+      "correct_answer": "They can't metabolize phenylalanine",
+      "explanation": "People with PKU lack the enzyme to break down phenylalanine, leading to harmful buildup in the brain.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Which artificial sweetener increases appetite?",
+      "options": ["Sucralose", "Stevia", "Erythritol", "Saccharin"],
+      "correct_answer": "Sucralose",
+      "explanation": "Sucralose may alter gut bacteria and hormone signals that regulate appetite.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "Which sweetener increases blood clotting risk?",
+      "options": ["Erythritol", "Saccharin", "Sucralose", "Stevia"],
+      "correct_answer": "Erythritol",
+      "explanation": "Erythritol has been linked to increased platelet activation, raising cardiovascular risk.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Which was the first artificial sweetener created?",
+      "options": ["Saccharin", "Stevia", "Sucralose", "Aspartame"],
+      "correct_answer": "Saccharin",
+      "explanation": "Saccharin was developed in the late 1800s and used during sugar shortages in wartime.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which sweetener is natural?",
+      "options": ["Stevia", "Saccharin", "Sucralose", "Aspartame"],
+      "correct_answer": "Stevia",
+      "explanation": "Stevia is a naturally derived sweetener from the Stevia rebaudiana plant.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What are the symptoms of hyperglycemia?",
+      "options": [
+        "Thirst, frequent urination, hunger",
+        "Nausea, dizziness, chills",
+        "Fatigue, headache, tremor",
+        "Blurred vision only"
+      ],
+      "correct_answer": "Thirst, frequent urination, hunger",
+      "explanation": "High blood glucose draws water into the urine, leading to thirst, urination, and hunger.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What are the symptoms of hypoglycemia?",
+      "options": [
+        "Irritability, confusion, fatigue",
+        "Extreme thirst, hunger, urination",
+        "Nausea, weakness, vomiting",
+        "Loss of appetite and thirst"
+      ],
+      "correct_answer": "Irritability, confusion, fatigue",
+      "explanation": "Low blood glucose reduces brain energy, causing irritability and fatigue.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is the treatment for hypoglycemia?",
+      "options": ["15g of carbs and wait 15 minutes", "Drink water", "Exercise", "Eat protein only"],
+      "correct_answer": "15g of carbs and wait 15 minutes",
+      "explanation": "The 15/15 rule treats hypoglycemia by consuming 15g of carbs and rechecking glucose after 15 minutes.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What type of diabetes occurs during pregnancy?",
+      "options": ["Gestational diabetes", "Type 1 diabetes", "Type 2 diabetes", "Pre-diabetes"],
+      "correct_answer": "Gestational diabetes",
+      "explanation": "Gestational diabetes develops during pregnancy and often resolves afterward but raises later risk for Type 2.",
+      "image_url": "insert_NIH_image_here"
+    }
+  ]
+}    {
+      "question": "Type 1 diabetes results from what problem?",
+      "options": [
+        "Pancreas stops producing insulin",
+        "Insulin resistance",
+        "High cholesterol",
+        "Overproduction of insulin"
+      ],
+      "correct_answer": "Pancreas stops producing insulin",
+      "explanation": "Type 1 diabetes is caused by autoimmune destruction of pancreatic beta cells, stopping insulin production.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Type 2 diabetes primarily involves what issue?",
+      "options": [
+        "Insulin resistance",
+        "No insulin production",
+        "Excess glucagon",
+        "Too much glycogen"
+      ],
+      "correct_answer": "Insulin resistance",
+      "explanation": "In Type 2 diabetes, cells do not respond properly to insulin, causing high blood sugar levels.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What hormone is secreted during fasting?",
+      "options": ["Glucagon", "Insulin", "Epinephrine", "Serotonin"],
+      "correct_answer": "Glucagon",
+      "explanation": "Glucagon raises blood glucose by signaling the liver to release stored glycogen.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What does insulin do?",
+      "options": [
+        "Moves glucose into cells",
+        "Raises blood pressure",
+        "Breaks down proteins",
+        "Increases fat oxidation"
+      ],
+      "correct_answer": "Moves glucose into cells",
+      "explanation": "Insulin enables glucose uptake into body cells to produce energy.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What condition is caused by failure to regulate blood sugar?",
+      "options": ["Diabetes", "Hypertension", "Obesity", "Anemia"],
+      "correct_answer": "Diabetes",
+      "explanation": "Diabetes is the result of poor insulin production or resistance, leading to chronically high blood sugar.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is PKU?",
+      "options": [
+        "A genetic disorder preventing phenylalanine breakdown",
+        "An allergy to lactose",
+        "A sugar deficiency",
+        "A thyroid disease"
+      ],
+      "correct_answer": "A genetic disorder preventing phenylalanine breakdown",
+      "explanation": "PKU prevents the body from metabolizing phenylalanine, which can cause brain damage if untreated.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is an essential amino acid?",
+      "options": [
+        "Amino acid that must come from diet",
+        "Non-protein nutrient",
+        "Made by the liver",
+        "A hormone precursor"
+      ],
+      "correct_answer": "Amino acid that must come from diet",
+      "explanation": "Essential amino acids cannot be synthesized by the body and must be consumed through food.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a nonessential amino acid?",
+      "options": [
+        "Made by the body",
+        "Must be eaten daily",
+        "Stored in muscle",
+        "Converted from fat"
+      ],
+      "correct_answer": "Made by the body",
+      "explanation": "Nonessential amino acids can be synthesized by the body from other compounds.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a conditionally essential amino acid?",
+      "options": [
+        "Nonessential that becomes essential if another is missing",
+        "Essential that becomes toxic if missing",
+        "Only needed in childhood",
+        "Formed only by diet"
+      ],
+      "correct_answer": "Nonessential that becomes essential if another is missing",
+      "explanation": "Certain amino acids become essential during illness or metabolic stress.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Example of conditionally essential amino acid pair?",
+      "options": [
+        "Tyrosine depends on phenylalanine",
+        "Glycine depends on alanine",
+        "Leucine depends on valine",
+        "Lysine depends on serine"
+      ],
+      "correct_answer": "Tyrosine depends on phenylalanine",
+      "explanation": "Phenylalanine helps synthesize tyrosine; without it, tyrosine becomes essential.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a complete protein?",
+      "options": [
+        "Contains all 9 essential amino acids",
+        "Contains only plant amino acids",
+        "Contains extra fat",
+        "Contains only nonessential amino acids"
+      ],
+      "correct_answer": "Contains all 9 essential amino acids",
+      "explanation": "Complete proteins provide all essential amino acids in sufficient quantities.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Which plant source is a complete protein?",
+      "options": ["Soy", "Pea", "Rice", "Potato"],
+      "correct_answer": "Soy",
+      "explanation": "Soy protein contains all nine essential amino acids, making it a complete plant protein.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What happens to excess protein intake?",
+      "options": [
+        "Converted to fat or excreted",
+        "Stored as glycogen",
+        "Used to make glucose only",
+        "Excreted unchanged"
+      ],
+      "correct_answer": "Converted to fat or excreted",
+      "explanation": "Excess protein is deaminated and converted to fat for storage.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is protein energy malnutrition?",
+      "options": [
+        "Lack of dietary protein causing swelling",
+        "Too much dietary protein",
+        "Low carbohydrate intake",
+        "Dehydration"
+      ],
+      "correct_answer": "Lack of dietary protein causing swelling",
+      "explanation": "Protein malnutrition can cause edema, fatigue, and stunted growth.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What are ketones?",
+      "options": [
+        "Byproducts of fat and protein breakdown",
+        "Simple sugars",
+        "Energy enzymes",
+        "Fiber particles"
+      ],
+      "correct_answer": "Byproducts of fat and protein breakdown",
+      "explanation": "Ketones form when fat and protein are metabolized for energy instead of carbohydrates.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "High ketone levels can cause?",
+      "options": [
+        "Brain fog, kidney damage, oxidation",
+        "Weight gain",
+        "Improved focus",
+        "Increased muscle mass"
+      ],
+      "correct_answer": "Brain fog, kidney damage, oxidation",
+      "explanation": "Excess ketones lead to acidosis and metabolic stress, damaging organs.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What happens if a person has excess ammonia?",
+      "options": [
+        "Nausea, fatigue, organ stress",
+        "Improved digestion",
+        "Increased energy",
+        "Increased appetite"
+      ],
+      "correct_answer": "Nausea, fatigue, organ stress",
+      "explanation": "Ammonia buildup from poor protein metabolism causes toxicity and fatigue.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which enzyme breaks down maltose?",
+      "options": ["Maltase", "Sucrase", "Lactase", "Amylase"],
+      "correct_answer": "Maltase",
+      "explanation": "Maltase splits maltose into two glucose molecules.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What enzyme breaks down sucrose?",
+      "options": ["Sucrase", "Lactase", "Maltase", "Amylase"],
+      "correct_answer": "Sucrase",
+      "explanation": "Sucrase breaks sucrose into glucose and fructose.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which disaccharide is found in milk?",
+      "options": ["Lactose", "Sucrose", "Maltose", "Galactose"],
+      "correct_answer": "Lactose",
+      "explanation": "Lactose is the milk sugar made from glucose and galactose.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "Where does most nutrient absorption occur?",
+      "options": ["Small intestine", "Stomach", "Large intestine", "Mouth"],
+      "correct_answer": "Small intestine",
+      "explanation": "The small intestine absorbs nutrients through villi and microvilli.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What do villi do?",
+      "options": [
+        "Increase absorption area in intestines",
+        "Store glycogen",
+        "Secrete insulin",
+        "Release enzymes"
+      ],
+      "correct_answer": "Increase absorption area in intestines",
+      "explanation": "Villi and microvilli dramatically increase the intestinal surface area for nutrient absorption.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which sweetener harms gut bacteria?",
+      "options": [
+        "Acesulfame potassium",
+        "Sucralose",
+        "Stevia",
+        "Glucose"
+      ],
+      "correct_answer": "Acesulfame potassium",
+      "explanation": "Acesulfame potassium negatively impacts gut microbiota diversity.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is the best way to maintain normal blood sugar?",
+      "options": [
+        "Balanced diet and regular exercise",
+        "High sugar intake",
+        "Fasting long hours",
+        "Avoid all carbs"
+      ],
+      "correct_answer": "Balanced diet and regular exercise",
+      "explanation": "Healthy eating and physical activity improve insulin sensitivity and glucose balance.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "A patient with insulin resistance should?",
+      "options": [
+        "Reduce refined carbs and increase fiber",
+        "Eat more sugar",
+        "Skip meals",
+        "Eat high-fat meals"
+      ],
+      "correct_answer": "Reduce refined carbs and increase fiber",
+      "explanation": "Fiber and exercise reduce insulin resistance and stabilize blood sugar.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "A client with PKU should avoid?",
+      "options": [
+        "Aspartame-sweetened foods",
+        "Whole grains",
+        "Fruit",
+        "Fatty foods"
+      ],
+      "correct_answer": "Aspartame-sweetened foods",
+      "explanation": "Aspartame contains phenylalanine, which PKU patients cannot metabolize.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "A vegan wants complete proteins. What should they eat?",
+      "options": [
+        "Soy or combine beans with grains",
+        "Only vegetables",
+        "Meat alternatives only",
+        "Fruit and nuts"
+      ],
+      "correct_answer": "Soy or combine beans with grains",
+      "explanation": "Combining plant foods or eating soy ensures intake of all essential amino acids.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "A client increases fiber but becomes constipated. What is missing?",
+      "options": ["Water intake", "Protein", "Sugar", "Fat"],
+      "correct_answer": "Water intake",
+      "explanation": "Water activates fiber in the gut; dehydration can lead to constipation.",
+      "image_url": "insert_USDA_image_here"
+    }
+  ]
+}
+    {
+      "question": "Type 1 diabetes results from what problem?",
+      "options": [
+        "Pancreas stops producing insulin",
+        "Insulin resistance",
+        "High cholesterol",
+        "Overproduction of insulin"
+      ],
+      "correct_answer": "Pancreas stops producing insulin",
+      "explanation": "Type 1 diabetes is caused by autoimmune destruction of pancreatic beta cells, stopping insulin production.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Type 2 diabetes primarily involves what issue?",
+      "options": [
+        "Insulin resistance",
+        "No insulin production",
+        "Excess glucagon",
+        "Too much glycogen"
+      ],
+      "correct_answer": "Insulin resistance",
+      "explanation": "In Type 2 diabetes, cells do not respond properly to insulin, causing high blood sugar levels.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What hormone is secreted during fasting?",
+      "options": ["Glucagon", "Insulin", "Epinephrine", "Serotonin"],
+      "correct_answer": "Glucagon",
+      "explanation": "Glucagon raises blood glucose by signaling the liver to release stored glycogen.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What does insulin do?",
+      "options": [
+        "Moves glucose into cells",
+        "Raises blood pressure",
+        "Breaks down proteins",
+        "Increases fat oxidation"
+      ],
+      "correct_answer": "Moves glucose into cells",
+      "explanation": "Insulin enables glucose uptake into body cells to produce energy.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What condition is caused by failure to regulate blood sugar?",
+      "options": ["Diabetes", "Hypertension", "Obesity", "Anemia"],
+      "correct_answer": "Diabetes",
+      "explanation": "Diabetes is the result of poor insulin production or resistance, leading to chronically high blood sugar.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is PKU?",
+      "options": [
+        "A genetic disorder preventing phenylalanine breakdown",
+        "An allergy to lactose",
+        "A sugar deficiency",
+        "A thyroid disease"
+      ],
+      "correct_answer": "A genetic disorder preventing phenylalanine breakdown",
+      "explanation": "PKU prevents the body from metabolizing phenylalanine, which can cause brain damage if untreated.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is an essential amino acid?",
+      "options": [
+        "Amino acid that must come from diet",
+        "Non-protein nutrient",
+        "Made by the liver",
+        "A hormone precursor"
+      ],
+      "correct_answer": "Amino acid that must come from diet",
+      "explanation": "Essential amino acids cannot be synthesized by the body and must be consumed through food.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a nonessential amino acid?",
+      "options": [
+        "Made by the body",
+        "Must be eaten daily",
+        "Stored in muscle",
+        "Converted from fat"
+      ],
+      "correct_answer": "Made by the body",
+      "explanation": "Nonessential amino acids can be synthesized by the body from other compounds.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a conditionally essential amino acid?",
+      "options": [
+        "Nonessential that becomes essential if another is missing",
+        "Essential that becomes toxic if missing",
+        "Only needed in childhood",
+        "Formed only by diet"
+      ],
+      "correct_answer": "Nonessential that becomes essential if another is missing",
+      "explanation": "Certain amino acids become essential during illness or metabolic stress.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Example of conditionally essential amino acid pair?",
+      "options": [
+        "Tyrosine depends on phenylalanine",
+        "Glycine depends on alanine",
+        "Leucine depends on valine",
+        "Lysine depends on serine"
+      ],
+      "correct_answer": "Tyrosine depends on phenylalanine",
+      "explanation": "Phenylalanine helps synthesize tyrosine; without it, tyrosine becomes essential.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a complete protein?",
+      "options": [
+        "Contains all 9 essential amino acids",
+        "Contains only plant amino acids",
+        "Contains extra fat",
+        "Contains only nonessential amino acids"
+      ],
+      "correct_answer": "Contains all 9 essential amino acids",
+      "explanation": "Complete proteins provide all essential amino acids in sufficient quantities.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Which plant source is a complete protein?",
+      "options": ["Soy", "Pea", "Rice", "Potato"],
+      "correct_answer": "Soy",
+      "explanation": "Soy protein contains all nine essential amino acids, making it a complete plant protein.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What happens to excess protein intake?",
+      "options": [
+        "Converted to fat or excreted",
+        "Stored as glycogen",
+        "Used to make glucose only",
+        "Excreted unchanged"
+      ],
+      "correct_answer": "Converted to fat or excreted",
+      "explanation": "Excess protein is deaminated and converted to fat for storage.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is protein energy malnutrition?",
+      "options": [
+        "Lack of dietary protein causing swelling",
+        "Too much dietary protein",
+        "Low carbohydrate intake",
+        "Dehydration"
+      ],
+      "correct_answer": "Lack of dietary protein causing swelling",
+      "explanation": "Protein malnutrition can cause edema, fatigue, and stunted growth.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What are ketones?",
+      "options": [
+        "Byproducts of fat and protein breakdown",
+        "Simple sugars",
+        "Energy enzymes",
+        "Fiber particles"
+      ],
+      "correct_answer": "Byproducts of fat and protein breakdown",
+      "explanation": "Ketones form when fat and protein are metabolized for energy instead of carbohydrates.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "High ketone levels can cause?",
+      "options": [
+        "Brain fog, kidney damage, oxidation",
+        "Weight gain",
+        "Improved focus",
+        "Increased muscle mass"
+      ],
+      "correct_answer": "Brain fog, kidney damage, oxidation",
+      "explanation": "Excess ketones lead to acidosis and metabolic stress, damaging organs.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What happens if a person has excess ammonia?",
+      "options": [
+        "Nausea, fatigue, organ stress",
+        "Improved digestion",
+        "Increased energy",
+        "Increased appetite"
+      ],
+      "correct_answer": "Nausea, fatigue, organ stress",
+      "explanation": "Ammonia buildup from poor protein metabolism causes toxicity and fatigue.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which enzyme breaks down maltose?",
+      "options": ["Maltase", "Sucrase", "Lactase", "Amylase"],
+      "correct_answer": "Maltase",
+      "explanation": "Maltase splits maltose into two glucose molecules.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What enzyme breaks down sucrose?",
+      "options": ["Sucrase", "Lactase", "Maltase", "Amylase"],
+      "correct_answer": "Sucrase",
+      "explanation": "Sucrase breaks sucrose into glucose and fructose.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which disaccharide is found in milk?",
+      "options": ["Lactose", "Sucrose", "Maltose", "Galactose"],
+      "correct_answer": "Lactose",
+      "explanation": "Lactose is the milk sugar made from glucose and galactose.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "Where does most nutrient absorption occur?",
+      "options": ["Small intestine", "Stomach", "Large intestine", "Mouth"],
+      "correct_answer": "Small intestine",
+      "explanation": "The small intestine absorbs nutrients through villi and microvilli.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What do villi do?",
+      "options": [
+        "Increase absorption area in intestines",
+        "Store glycogen",
+        "Secrete insulin",
+        "Release enzymes"
+      ],
+      "correct_answer": "Increase absorption area in intestines",
+      "explanation": "Villi and microvilli dramatically increase the intestinal surface area for nutrient absorption.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which sweetener harms gut bacteria?",
+      "options": [
+        "Acesulfame potassium",
+        "Sucralose",
+        "Stevia",
+        "Glucose"
+      ],
+      "correct_answer": "Acesulfame potassium",
+      "explanation": "Acesulfame potassium negatively impacts gut microbiota diversity.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is the best way to maintain normal blood sugar?",
+      "options": [
+        "Balanced diet and regular exercise",
+        "High sugar intake",
+        "Fasting long hours",
+        "Avoid all carbs"
+      ],
+      "correct_answer": "Balanced diet and regular exercise",
+      "explanation": "Healthy eating and physical activity improve insulin sensitivity and glucose balance.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "A patient with insulin resistance should?",
+      "options": [
+        "Reduce refined carbs and increase fiber",
+        "Eat more sugar",
+        "Skip meals",
+        "Eat high-fat meals"
+      ],
+      "correct_answer": "Reduce refined carbs and increase fiber",
+      "explanation": "Fiber and exercise reduce insulin resistance and stabilize blood sugar.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "A client with PKU should avoid?",
+      "options": [
+        "Aspartame-sweetened foods",
+        "Whole grains",
+        "Fruit",
+        "Fatty foods"
+      ],
+      "correct_answer": "Aspartame-sweetened foods",
+      "explanation": "Aspartame contains phenylalanine, which PKU patients cannot metabolize.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "A vegan wants complete proteins. What should they eat?",
+      "options": [
+        "Soy or combine beans with grains",
+        "Only vegetables",
+        "Meat alternatives only",
+        "Fruit and nuts"
+      ],
+      "correct_answer": "Soy or combine beans with grains",
+      "explanation": "Combining plant foods or eating soy ensures intake of all essential amino acids.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "A client increases fiber but becomes constipated. What is missing?",
+      "options": ["Water intake", "Protein", "Sugar", "Fat"],
+      "correct_answer": "Water intake",
+      "explanation": "Water activates fiber in the gut; dehydration can lead to constipation.",
+      "image_url": "insert_USDA_image_here"
+    }
+      {
+      "question": "Type 1 diabetes results from what problem?",
+      "options": [
+        "Pancreas stops producing insulin",
+        "Insulin resistance",
+        "High cholesterol",
+        "Overproduction of insulin"
+      ],
+      "correct_answer": "Pancreas stops producing insulin",
+      "explanation": "Type 1 diabetes is caused by autoimmune destruction of pancreatic beta cells, stopping insulin production.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Type 2 diabetes primarily involves what issue?",
+      "options": [
+        "Insulin resistance",
+        "No insulin production",
+        "Excess glucagon",
+        "Too much glycogen"
+      ],
+      "correct_answer": "Insulin resistance",
+      "explanation": "In Type 2 diabetes, cells do not respond properly to insulin, causing high blood sugar levels.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What hormone is secreted during fasting?",
+      "options": ["Glucagon", "Insulin", "Epinephrine", "Serotonin"],
+      "correct_answer": "Glucagon",
+      "explanation": "Glucagon raises blood glucose by signaling the liver to release stored glycogen.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What does insulin do?",
+      "options": [
+        "Moves glucose into cells",
+        "Raises blood pressure",
+        "Breaks down proteins",
+        "Increases fat oxidation"
+      ],
+      "correct_answer": "Moves glucose into cells",
+      "explanation": "Insulin enables glucose uptake into body cells to produce energy.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What condition is caused by failure to regulate blood sugar?",
+      "options": ["Diabetes", "Hypertension", "Obesity", "Anemia"],
+      "correct_answer": "Diabetes",
+      "explanation": "Diabetes is the result of poor insulin production or resistance, leading to chronically high blood sugar.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is PKU?",
+      "options": [
+        "A genetic disorder preventing phenylalanine breakdown",
+        "An allergy to lactose",
+        "A sugar deficiency",
+        "A thyroid disease"
+      ],
+      "correct_answer": "A genetic disorder preventing phenylalanine breakdown",
+      "explanation": "PKU prevents the body from metabolizing phenylalanine, which can cause brain damage if untreated.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is an essential amino acid?",
+      "options": [
+        "Amino acid that must come from diet",
+        "Non-protein nutrient",
+        "Made by the liver",
+        "A hormone precursor"
+      ],
+      "correct_answer": "Amino acid that must come from diet",
+      "explanation": "Essential amino acids cannot be synthesized by the body and must be consumed through food.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a nonessential amino acid?",
+      "options": [
+        "Made by the body",
+        "Must be eaten daily",
+        "Stored in muscle",
+        "Converted from fat"
+      ],
+      "correct_answer": "Made by the body",
+      "explanation": "Nonessential amino acids can be synthesized by the body from other compounds.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a conditionally essential amino acid?",
+      "options": [
+        "Nonessential that becomes essential if another is missing",
+        "Essential that becomes toxic if missing",
+        "Only needed in childhood",
+        "Formed only by diet"
+      ],
+      "correct_answer": "Nonessential that becomes essential if another is missing",
+      "explanation": "Certain amino acids become essential during illness or metabolic stress.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Example of conditionally essential amino acid pair?",
+      "options": [
+        "Tyrosine depends on phenylalanine",
+        "Glycine depends on alanine",
+        "Leucine depends on valine",
+        "Lysine depends on serine"
+      ],
+      "correct_answer": "Tyrosine depends on phenylalanine",
+      "explanation": "Phenylalanine helps synthesize tyrosine; without it, tyrosine becomes essential.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is a complete protein?",
+      "options": [
+        "Contains all 9 essential amino acids",
+        "Contains only plant amino acids",
+        "Contains extra fat",
+        "Contains only nonessential amino acids"
+      ],
+      "correct_answer": "Contains all 9 essential amino acids",
+      "explanation": "Complete proteins provide all essential amino acids in sufficient quantities.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "Which plant source is a complete protein?",
+      "options": ["Soy", "Pea", "Rice", "Potato"],
+      "correct_answer": "Soy",
+      "explanation": "Soy protein contains all nine essential amino acids, making it a complete plant protein.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What happens to excess protein intake?",
+      "options": [
+        "Converted to fat or excreted",
+        "Stored as glycogen",
+        "Used to make glucose only",
+        "Excreted unchanged"
+      ],
+      "correct_answer": "Converted to fat or excreted",
+      "explanation": "Excess protein is deaminated and converted to fat for storage.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What is protein energy malnutrition?",
+      "options": [
+        "Lack of dietary protein causing swelling",
+        "Too much dietary protein",
+        "Low carbohydrate intake",
+        "Dehydration"
+      ],
+      "correct_answer": "Lack of dietary protein causing swelling",
+      "explanation": "Protein malnutrition can cause edema, fatigue, and stunted growth.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What are ketones?",
+      "options": [
+        "Byproducts of fat and protein breakdown",
+        "Simple sugars",
+        "Energy enzymes",
+        "Fiber particles"
+      ],
+      "correct_answer": "Byproducts of fat and protein breakdown",
+      "explanation": "Ketones form when fat and protein are metabolized for energy instead of carbohydrates.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "High ketone levels can cause?",
+      "options": [
+        "Brain fog, kidney damage, oxidation",
+        "Weight gain",
+        "Improved focus",
+        "Increased muscle mass"
+      ],
+      "correct_answer": "Brain fog, kidney damage, oxidation",
+      "explanation": "Excess ketones lead to acidosis and metabolic stress, damaging organs.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What happens if a person has excess ammonia?",
+      "options": [
+        "Nausea, fatigue, organ stress",
+        "Improved digestion",
+        "Increased energy",
+        "Increased appetite"
+      ],
+      "correct_answer": "Nausea, fatigue, organ stress",
+      "explanation": "Ammonia buildup from poor protein metabolism causes toxicity and fatigue.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which enzyme breaks down maltose?",
+      "options": ["Maltase", "Sucrase", "Lactase", "Amylase"],
+      "correct_answer": "Maltase",
+      "explanation": "Maltase splits maltose into two glucose molecules.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "What enzyme breaks down sucrose?",
+      "options": ["Sucrase", "Lactase", "Maltase", "Amylase"],
+      "correct_answer": "Sucrase",
+      "explanation": "Sucrase breaks sucrose into glucose and fructose.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which disaccharide is found in milk?",
+      "options": ["Lactose", "Sucrose", "Maltose", "Galactose"],
+      "correct_answer": "Lactose",
+      "explanation": "Lactose is the milk sugar made from glucose and galactose.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "Where does most nutrient absorption occur?",
+      "options": ["Small intestine", "Stomach", "Large intestine", "Mouth"],
+      "correct_answer": "Small intestine",
+      "explanation": "The small intestine absorbs nutrients through villi and microvilli.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "What do villi do?",
+      "options": [
+        "Increase absorption area in intestines",
+        "Store glycogen",
+        "Secrete insulin",
+        "Release enzymes"
+      ],
+      "correct_answer": "Increase absorption area in intestines",
+      "explanation": "Villi and microvilli dramatically increase the intestinal surface area for nutrient absorption.",
+      "image_url": "insert_OpenStax_image_here"
+    },
+    {
+      "question": "Which sweetener harms gut bacteria?",
+      "options": [
+        "Acesulfame potassium",
+        "Sucralose",
+        "Stevia",
+        "Glucose"
+      ],
+      "correct_answer": "Acesulfame potassium",
+      "explanation": "Acesulfame potassium negatively impacts gut microbiota diversity.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "What is the best way to maintain normal blood sugar?",
+      "options": [
+        "Balanced diet and regular exercise",
+        "High sugar intake",
+        "Fasting long hours",
+        "Avoid all carbs"
+      ],
+      "correct_answer": "Balanced diet and regular exercise",
+      "explanation": "Healthy eating and physical activity improve insulin sensitivity and glucose balance.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "A patient with insulin resistance should?",
+      "options": [
+        "Reduce refined carbs and increase fiber",
+        "Eat more sugar",
+        "Skip meals",
+        "Eat high-fat meals"
+      ],
+      "correct_answer": "Reduce refined carbs and increase fiber",
+      "explanation": "Fiber and exercise reduce insulin resistance and stabilize blood sugar.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "A client with PKU should avoid?",
+      "options": [
+        "Aspartame-sweetened foods",
+        "Whole grains",
+        "Fruit",
+        "Fatty foods"
+      ],
+      "correct_answer": "Aspartame-sweetened foods",
+      "explanation": "Aspartame contains phenylalanine, which PKU patients cannot metabolize.",
+      "image_url": "insert_NIH_image_here"
+    },
+    {
+      "question": "A vegan wants complete proteins. What should they eat?",
+      "options": [
+        "Soy or combine beans with grains",
+        "Only vegetables",
+        "Meat alternatives only",
+        "Fruit and nuts"
+      ],
+      "correct_answer": "Soy or combine beans with grains",
+      "explanation": "Combining plant foods or eating soy ensures intake of all essential amino acids.",
+      "image_url": "insert_USDA_image_here"
+    },
+    {
+      "question": "A client increases fiber but becomes constipated. What is missing?",
+      "options": ["Water intake", "Protein", "Sugar", "Fat"],
+      "correct_answer": "Water intake",
+      "explanation": "Water activates fiber in the gut; dehydration can lead to constipation.",
+      "image_url": "insert_USDA_image_here"
+    }
+  ]
+}
+
